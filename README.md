@@ -121,7 +121,7 @@ This platform strictly adheres to the National Institute of Standards and Techno
 | Member Name | Role / Responsibility | GitHub Profile |
 | :--- | :--- | :--- |
 | **Om Pardeshi** | Cloud Architecture & Serverless FaaS Integration | [@ompardeshi3369-commits](https://github.com/ompardeshi3369-commits) |
-| **Group Member 2** | Cloud Database (BaaS) & Security Policies (RLS) | [@username](https://github.com/NehaNikumbh/cloudpdf1/) |
+| **Neha Nikumbh** | Cloud Database (BaaS) & Security Policies (RLS) | [@](https://github.com/NehaNikumbh/cloudpdf1/) |
 | **Group Member 3** | Frontend Client & Cloud Telemetry Console | [@username](https://github.com/) |
 
 ---
